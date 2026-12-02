@@ -1,0 +1,34 @@
+.hero{
+  padding-top: 70px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  color: black;
+}
+.hero-search{
+  display: flex;
+}
+.hero-sub{
+  margin: 0;
+  width: 50%;
+  color: rgb(101, 101, 101);
+  line-height: 1.3;
+}
+input::placeholder{
+  font-size: 15px;
+}
+input{
+  width: 80%;
+  padding: 15px;
+  border-radius: 15px;
+  border: none;
+  font-size: 13px;
+}
+form button{
+  background-color: #E63946;
+  padding: 15px 10px;
+  border: none;
+  color: white;
+  font-weight: bold;
+  border-radius: 15px;
+}

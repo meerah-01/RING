@@ -1,0 +1,27 @@
+.cart-section{
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 70px;
+  padding: 70px 0px;
+}
+.cart-section h1{
+  font-size: 23px;
+  font-weight: 750;
+}
+.cartBody{
+  display: flex;
+  flex-direction: column;
+  background-color: white;
+  align-items: center;
+  justify-content: center;
+  padding: 35px 0px;
+  border-radius: 20px;
+}
+.cartBody button{
+  background-color: #E63946;
+  color: white;
+  border-radius: 10px;
+  font-weight: bold;
+  border: none;
+  padding: 10px;
+}

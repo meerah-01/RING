@@ -1,0 +1,51 @@
+.stores{
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  margin-top: 30px;
+}
+.store-grid{
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+}
+.store-card{
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 15px;
+  background-color: white;
+  padding: 10px;
+  margin: 10px;
+  border-radius: 20px;
+  text-decoration: none;
+  color: black;
+}
+.store-name{
+  font-weight: bold;
+  font-size: 15px;
+}
+.store-about{
+  margin-left: 0;
+}
+.store-about p, .card-info p{
+  margin: 3px 0;
+}
+.store-loc{
+  font-weight: bolder;
+  color: rgb(101, 101, 101);
+}
+.store-logo span{
+  background-color: rgba(128, 128, 128, 0.116);
+  padding: 10px 13px;
+  border-radius: 10px;
+}
+.store-logo img{
+  width: 22%;
+}
+
+@media (max-width: 769px) {
+.store-grid{
+  grid-template-columns: repeat(1, 1fr);
+}
+
+}

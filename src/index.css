@@ -1,0 +1,15 @@
+*{
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+body{
+  padding: 0px 12%;
+  margin: 0;
+  background-color: rgb(240, 240, 240);
+}
+
+@media (max-width: 769px) {
+body{
+  padding: 0px 5%;
+ }
+}

@@ -1,0 +1,13 @@
+.explore{
+  background-color: black;
+  border-radius: 20px;
+  width: 100%;
+  padding: 20px 10px;
+  margin: 20px 10px 90px 10px;
+}
+.quick-action{
+  text-decoration: none;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+}
